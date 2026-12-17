@@ -1,6 +1,6 @@
 # Hi, I'm Edison 👋
 
-I build small Python tools: bots, scrapers, order systems and automations.
+I build Python tools: bots, scrapers, order systems and automations.
 Based in Palompon, Leyte, Philippines.
 
 **Open to remote, part-time, and gig work.**
@@ -11,7 +11,7 @@ Based in Palompon, Leyte, Philippines.
 - Connect Google Sheets and Telegram
 - Telegram and Discord bots
 - Scrapers that collect data into a spreadsheet
-- Small Flask web tools and dashboards
+- Flask web tools and dashboards
 
 ## Featured projects
 
